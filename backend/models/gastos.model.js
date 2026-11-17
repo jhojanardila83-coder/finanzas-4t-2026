@@ -1,9 +1,16 @@
 const database = require ("../db/Conexion_")
 
+class GatosModel{
 
-const obtenerDatos = async () =>{
-    const result = await database.query("SELECT * FROM proyecto_interfaz")
-    console.log(result)
+    static async ObtenerGatos(){
+
+        const resultado = await database.query("SELECT * FROM transacciones")
+        console.log(resultado)
+        return resultado
+
+    }
+
 }
 
-obtenerDatos()
+
+prueba.ObtenerGatos()

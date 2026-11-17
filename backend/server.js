@@ -1,13 +1,10 @@
-const exppress = require("express")
+const express = require("express")
+const router = require ("./routes/router")
 const app = express()
 let port = 4000
-app.get("/",(req,res)=>{
 
-})
+app.use("/api",router)
+app.listen(port, () =>{
 
-
-
-
-app.listen(port,"<h1>test</h1>"=>{
-console.log(`corriendo en el ${port}`)
+console.log(`Corriendo en el ${port}`)
 })
