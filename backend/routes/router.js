@@ -1,7 +1,10 @@
-const express = require ("express")
+const express = require("express")
 const router = express.Router()
-const controlador = require ("../controller/gats.controller")}
+const controlador = require("../controller/gastos.controller")
+const controlador2 = require("../controller/categorias.controller")
 
-router.get("/gastos", controlador.ObtenerGatos)
+router.get("/gastos", controlador.ObtenerGastos)
+router.get("/categorias", controlador2.ObtenerCategorias)
 
 module.exports = router
+

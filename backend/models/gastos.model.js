@@ -1,11 +1,12 @@
-const database = require ("../db/Conexion_")
+const database = require("../db/Conexion_")
 
-class GatosModel{
+class GastosModel{
 
-    static async ObtenerGatos(){
+    static async ObtenerGastos(){
 
-        const resultado = await database.query("SELECT * FROM transacciones")
+        const [resultado] = await database.query("SELECT * FROM gastos")
         console.log(resultado)
+        //[datos][metadatos]
         return resultado
 
     }
@@ -13,4 +14,4 @@ class GatosModel{
 }
 
 
-prueba.ObtenerGatos()
+module.exports = GastosModel

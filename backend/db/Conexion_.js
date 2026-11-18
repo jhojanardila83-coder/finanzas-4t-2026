@@ -5,7 +5,7 @@ const pool = mysql.createPool({
     user: 'root',
     password: '',
     port: 3306,
-    database:'Finanzas2',
+    database:'administracion_gastos',
 
 
 

@@ -1,16 +1,17 @@
-const modelo = require ("../models/gastos.model")
+const modelo = require("../models/gastos.model")
 
 class GastosController{
 
-    static async ObtenerGatos (req,res){
+    static async ObtenerGastos (req,res){
 
-        const datos = await modelo.ObtenerGatos()
+        const datos = await modelo.ObtenerGastos()
         return res.json(
-
+            datos
         )
 
     }
+    
 
 }
 
-const prueba = GastosController
+module.exports = GastosController
