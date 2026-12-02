@@ -14,7 +14,9 @@ class GastosController{
     
 
 
+static async crearGasto(){
 
+}
 
 
 }

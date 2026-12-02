@@ -12,6 +12,7 @@ class CategoriasModel{
     }
 
 }
+sta
 
 
 module.exports = CategoriasModel
